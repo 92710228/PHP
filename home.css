@@ -1,0 +1,64 @@
+body {
+	font-family: Arial, sans-serif;
+	background-color: #f4f4f4;
+	margin: 0;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	height: 100vh;
+}
+
+.mainpage {
+	background-color: #fff;
+	padding: 20px;
+	border-radius: 10px;
+	box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+	text-align: center;
+}
+
+.header {
+	color: #4CAF50;
+	font-size: 36px;
+	margin-bottom: 20px;
+}
+
+.mainbody table {
+	margin: 0 auto;
+	border-collapse: collapse;
+	width: 100%;
+}
+
+.mainbody td {
+	padding: 10px;
+}
+
+input[type="text"],
+input[type="password"] {
+	padding: 10px;
+	border-radius: 5px;
+	border: 1px solid #ccc;
+	width: 100%;
+	box-sizing: border-box;
+	margin-top: 5px;
+	margin-bottom: 10px;
+}
+
+input[type="button"],
+input[type="reset"] {
+	padding: 10px 20px;
+	border: none;
+	border-radius: 5px;
+	cursor: pointer;
+	background-color: #4CAF50;
+	color: #fff;
+	margin-right: 10px;
+}
+
+.input-error {
+	border: 1px solid #ff0000 !important;
+}
+
+.footer {
+	margin-top: 20px;
+	color: #666;
+}
